@@ -15,7 +15,7 @@ header {
     height: 60px;
 }
 
-header nav {
+nav {
     display: flex;
     justify-content: flex-end;
 }
